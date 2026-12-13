@@ -1,5 +1,5 @@
 {
-  "name": "@beemnetbee/pack-cli",
+  "name": "pack-cli",
   "version": "2.0.0",
   "description": "PACK — Universal application packaging and compilation engine. One command. Any supported archive. Any supported project. Any supported platform.",
   "type": "module",
@@ -41,12 +41,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pack-engine/pack-cli.git"
+    "url": "git+https://github.com/beemnet-bee/pack-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/pack-engine/pack-cli/issues"
+    "url": "https://github.com/beemnet-bee/pack-cli/issues"
   },
-  "homepage": "https://github.com/pack-engine/pack-cli#readme",
+  "homepage": "https://github.com/beemnet-bee/pack-cli#readme",
   "dependencies": {
     "boxen": "^8.0.1",
     "chalk": "^5.4.1",
