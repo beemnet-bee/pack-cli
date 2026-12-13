@@ -1,0 +1,24 @@
+{
+  "name": "My Application",
+  "appId": "com.example.application",
+  "defaultTarget": "apk",
+  "icon": "auto",
+  "output": "./releases",
+  "cleanAfterBuild": true,
+  "targets": {
+    "android": {
+      "buildType": "debug",
+      "capacitorVersion": null
+    },
+    "windows": { "variant": "portable" },
+    "linux": { "variant": "appimage" },
+    "macos": { "variant": "dmg" },
+    "ios": { "teamId": null }
+  },
+  "limits": {
+    "maxArchiveBytes": 4294967296,
+    "maxExtractBytes": 2147483648,
+    "maxFiles": 25000,
+    "maxCompressionRatio": 2000
+  }
+}

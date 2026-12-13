@@ -1,0 +1,66 @@
+{
+  "name": "@beemnetbee/pack-cli",
+  "version": "2.0.0",
+  "description": "PACK — Universal application packaging and compilation engine. One command. Any supported archive. Any supported project. Any supported platform.",
+  "type": "module",
+  "bin": {
+    "pack": "./bin/pack.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "templates/",
+    "assets/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "prepublishOnly": "npm test",
+    "start": "node bin/pack.js",
+    "link": "npm link"
+  },
+  "keywords": [
+    "pack",
+    "pack-cli",
+    "packaging",
+    "build",
+    "apk",
+    "electron",
+    "capacitor",
+    "appimage",
+    "cli",
+    "universal",
+    "compiler",
+    "distribution"
+  ],
+  "author": "PACK Engine Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pack-engine/pack-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pack-engine/pack-cli/issues"
+  },
+  "homepage": "https://github.com/pack-engine/pack-cli#readme",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "commander": "^12.1.0",
+    "enquirer": "^2.4.1",
+    "figures": "^6.1.0",
+    "gradient-string": "^2.0.2",
+    "ora": "^8.2.0",
+    "sharp": "^0.34.2",
+    "tar-stream": "^3.3.0",
+    "unbzip2-stream": "^1.4.3",
+    "yauzl": "^3.2.0"
+  },
+  "devDependencies": {
+    "adm-zip": "^0.6.1"
+  }
+}
